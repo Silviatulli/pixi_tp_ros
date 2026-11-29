@@ -69,7 +69,7 @@ with `curl` installed.
    ```
 
    Close and reopen the terminal so Pixi is added to your `PATH`.
-   
+
 3. Clone the project where you want it to be:
 
    ```bash
@@ -77,3 +77,8 @@ with `curl` installed.
    cd pixi_ros_tp
    pixi shell
    ```
+
+
+## Remarques
+
+Run `pixi shell ` in every new terminal. 

@@ -1,7 +1,7 @@
 [workspace]
 authors = ["Laila MANSOUR <laila1mansour@gmail.com>"]
 channels = ["https://prefix.dev/robostack-jazzy", "https://prefix.dev/conda-forge"]
-name = "TP1"
+name = "TP_ROS"
 platforms = ["linux-64", "osx-64", "osx-arm64"]
 version = "0.1.0"
 
@@ -11,3 +11,7 @@ version = "0.1.0"
 ros-jazzy-desktop = ">=0.11.0,<0.12"
 ros-dev-tools = ">=1.0.3,<2"
 ros-jazzy-action-tutorials-py = ">=0.33.11,<0.34"
+ros-jazzy-turtlebot3 = ">=2.3.6,<3"
+ros-jazzy-turtlebot3-msgs = ">=2.4.0,<3"
+ros-jazzy-turtlebot3-simulations = ">=2.3.7,<3"
+ros-jazzy-turtlebot3-teleop = ">=2.3.6,<3"
